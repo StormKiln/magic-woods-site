@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Magic Woods</title>
+<meta name="claude:search" content="Design mockup of the Magic Woods website, home of a children's podcast and book series. Scrolling walks you down a 3D illustrated forest path from a moonlit lake through day, sunset, snow, autumn and twilight, stopping at the author's story, three podcasts and fourteen books. Also known as an immersive scrollytelling site or forest walk website.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Grandstander:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="woods" role="img" aria-label="An illustrated forest path that moves as you scroll, passing from a moonlit lake through summer, sunset, winter and autumn woods"></canvas>
+
+<header>
+  <a class="logo" href="#home">Magic Woods</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a><a href="#podcasts">Podcasts</a><a href="#books">Books</a><a href="#write">Write</a>
+  </nav>
+  <div class="tools">
+    <button id="sound" type="button" aria-pressed="false">Sound</button>
+    <button id="plain" type="button" aria-pressed="false">Simple view</button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="home" data-name="The lake">
+    <div class="in hero">
+      <h1>Magic Woods</h1>
+      <a class="btn" href="#about">Walk into the woods</a>
+      <p class="hint">or scroll to follow the path</p>
+    </div>
+  </section>
+
+  <section id="about" data-name="About the author">
+    <div class="in sign author">
+      <img src="img/author.webp" width="420" height="458" alt="George Patrick Leal, smiling">
+      <div>
+        <h2>About the author</h2>
+        <p>Hello! I'm a teacher from Vermont and the creator of the Magic Woods podcast and book series. I began the podcast during the pandemic when the school year was interrupted. My class was heartbroken about missing the conclusion of the Magic Woods tales we’d been sharing together, so I listened to my wife's advice and started recording the stories for them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="write" data-name="Patreon and post">
+    <div class="in pair">
+      <div class="sign post">
+        <a class="btn" href="https://patreon.com/MagicWoods">Magic Woods Patreon page</a>
+        <h3>Write to the author at:</h3>
+        <address>George Leal<br>PO Box 252<br>Essex Junction, VT 05453</address>
+        <p>or <a href="mailto:georgepatrickleal@gmail.com">georgepatrickleal@<wbr>gmail.com</a></p>
+      </div>
+      <div class="sign">
+        <p>What began as a way to stay connected with my students has since grown, thanks to word of mouth, into something truly special. The podcast has now been played in more than fifty countries, and new fans are discovering the show all the time!</p>
+        <p>Links to the podcasts and the books are below; a link to the Patreon page (featuring exclusive content!) is to the left.</p>
+        <p>All the best,<br><b class="sig">George Patrick Leal</b></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="podcasts" data-name="The podcasts">
+    <div class="in">
+      <h2>The podcasts</h2>
+      <ul class="row pods">
+        <li><a href="https://www.patreon.com/public-rss/13256316?show=1767308"><img src="img/pod-original.webp" width="560" height="560" alt=""><span><b>Magic Woods</b>The new version of the original podcast!</span></a></li>
+        <li><a href="https://www.patreon.com/public-rss/13256316?show=1812015"><img src="img/pod-legends.webp" width="560" height="560" alt=""><span><b>Legends of Magic Woods</b>A prequel to the original podcast, recommended for ages 7 and up!</span></a></li>
+        <li><a href="https://www.patreon.com/collection/1812048"><img src="img/pod-beyond.webp" width="560" height="560" alt=""><span><b>The Worlds Beyond Magic Woods</b>A sequel to the other two podcasts!</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="books" data-name="Magic Woods books">
+    <div class="in">
+      <h2>The Magic Woods series</h2>
+      <ul class="row">
+        <li><a href="https://www.amazon.com/gp/product/B0C2S71QNN"><img src="img/pumpkin.webp" width="560" height="839" alt=""><span><b>The Pumpkin of Magic Woods</b>Book 1</span></a></li>
+        <li><a href="https://www.amazon.com/gp/product/B0C2S22XKD"><img src="img/crowns.webp" width="560" height="839" alt=""><span><b>The Lost Crowns of Magic Woods</b>Book 2</span></a></li>
+        <li><a href="https://www.amazon.com/gp/product/B0CDNM8318"><img src="img/lastdays.webp" width="560" height="839" alt=""><span><b>The Last Days of Magic Woods</b>Book 3</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="legends" data-name="Legends 1 to 3">
+    <div class="in">
+      <h2>Legends of Magic Woods</h2>
+      <ul class="row">
+        <li><a href="https://www.amazon.com/dp/B09XYXPXD9"><img src="img/legends1.webp" width="560" height="839" alt=""><span><b>The Adventures of Aira</b>Legends, book 1</span></a></li>
+        <li><a href="https://www.amazon.com/dp/B09XZMF2FB"><img src="img/legends2.webp" width="560" height="839" alt=""><span><b>Sisters of the Golden Circle</b>Legends, book 2</span></a></li>
+        <li><a href="https://www.amazon.com/gp/product/B09XZHG2VB"><img src="img/legends3.webp" width="560" height="839" alt=""><span><b>The Fortunate Four</b>Legends, book 3</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="legends-winter" data-name="Legends 4 to 6">
+    <div class="in">
+      <h2>The Legends continue</h2>
+      <ul class="row">
+        <li><a href="https://www.amazon.com/gp/product/B0CZSFTGKX"><img src="img/legends4.webp" width="560" height="839" alt=""><span><b>The Changing of the World</b>Legends, book 4</span></a></li>
+        <li><a href="https://www.amazon.com/gp/product/B0CZSGW5FB"><img src="img/legends5.webp" width="560" height="839" alt=""><span><b>The Lost Kingdom</b>Legends, book 5</span></a></li>
+        <li><a href="https://www.amazon.com/dp/B0D6C4TNLT"><img src="img/legends6.webp" width="560" height="839" alt=""><span><b>Forgotten Tales</b>Legends, book 6</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="adventures" data-name="Halfshadow and more">
+    <div class="in">
+      <h2>Halfshadow and two adventures</h2>
+      <ul class="row">
+        <li><a href="https://a.co/d/bUzBwmY"><img src="img/legends7.webp" width="560" height="839" alt=""><span><b>Halfshadow</b>Legends, book 7</span></a></li>
+        <li><a href="https://a.co/d/aHZfA5f"><img src="img/friends.webp" width="560" height="839" alt=""><span><b>Friends of the Disappeared</b>A Magic Woods adventure</span></a></li>
+        <li><a href="https://a.co/d/0p8BykU"><img src="img/three.webp" width="560" height="839" alt=""><span><b>Three for Yesterday</b>A Magic Woods adventure</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="beyond" data-name="The worlds beyond">
+    <div class="in">
+      <h2>The worlds beyond</h2>
+      <ul class="row two">
+        <li><a href="https://www.amazon.com/gp/product/B0CFD9M6GS"><img src="img/beyond.webp" width="560" height="839" alt=""><span><b>The Worlds Beyond Magic Woods</b>The final volume of the Magic Woods series</span></a></li>
+        <li><a href="https://a.co/d/8jucWi1"><img src="img/guide.webp" width="560" height="839" alt=""><span><b>The Complete Guide to Magic Woods (and the Worlds Beyond)</b>The seventh edition, complete with full-color maps!</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="clearing" data-name="The end of the path">
+    <footer class="in hero">
+      <h2 class="big">Magic Woods</h2>
+      <p class="links"><a href="#podcasts">Podcasts</a><a href="#books">Books</a><a href="https://patreon.com/MagicWoods">Patreon</a><a href="#write">Write to George</a></p>
+      <a class="btn" href="#home">Walk back to the lake</a>
+      <p class="hint">Design mockup of <a href="https://www.magic-woods.net/">magic-woods.net</a></p>
+    </footer>
+  </section>
+</main>
+
+<div id="trail">
+  <button id="prev" type="button" aria-label="Previous stop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <nav aria-label="Stops on the path"><svg id="line" preserveAspectRatio="none" viewBox="0 0 100 20" aria-hidden="true"><path/></svg><ol id="stops"></ol></nav>
+  <button id="next" type="button"><span id="nextname">About the author</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+<div id="spacer" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="forest.js"></script>
+<script src="walk.js"></script>
+</body>
+</html>
